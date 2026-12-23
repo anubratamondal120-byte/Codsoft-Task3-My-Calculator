@@ -23,3 +23,4 @@ arr.forEach(button => {
         }
     })
 })
+// Calculator Project Completed
